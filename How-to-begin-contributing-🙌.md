@@ -1,4 +1,4 @@
-# Pre-requisites
+# Prerequisites
 
  - ***Fork*** the repository!
  - Set up your environment:
